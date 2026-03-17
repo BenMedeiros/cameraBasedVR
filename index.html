@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Head-Tracked Three.js Demo</title>
+  </head>
+  <body>
+    <div id="app">
+      <aside class="panel">
+        <h1>Head-tracked object demo</h1>
+        <p class="intro">
+          Start the webcam, let the app find your face, then move your head left/right/up/down.
+          The camera will shift as if you are moving around the object.
+        </p>
+
+        <div class="controls">
+          <button id="startButton" class="button button--primary">Start camera</button>
+          <button id="recenterButton" class="button" disabled>Recenter</button>
+        </div>
+
+        <label class="toggle">
+          <input id="invertXCheckbox" type="checkbox" checked />
+          <span>Invert X for mirrored feel</span>
+        </label>
+
+        <label class="sliderRow">
+          <span>Sensitivity</span>
+          <input id="sensitivitySlider" type="range" min="0.4" max="2.5" step="0.05" value="1.2" />
+          <output id="sensitivityValue">1.20x</output>
+        </label>
+
+        <dl class="stats">
+          <div>
+            <dt>Status</dt>
+            <dd id="statusText">Loading model…</dd>
+          </div>
+          <div>
+            <dt>Tracked face</dt>
+            <dd id="trackingText">No face yet</dd>
+          </div>
+          <div>
+            <dt>Camera offset</dt>
+            <dd id="cameraText">x 0.00 • y 0.00 • z 0.00</dd>
+          </div>
+        </dl>
+
+        <p class="notes">
+          This version uses face landmarks from your webcam in the browser. No backend server is required.
+        </p>
+      </aside>
+
+      <main class="stageWrap">
+        <canvas id="sceneCanvas"></canvas>
+        <video id="webcamPreview" autoplay playsinline muted></video>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
