@@ -22,16 +22,16 @@ type Baseline = {
   eyeDistance: number
 }
 
-const canvas = document.querySelector<HTMLCanvasElement>('#sceneCanvas')
-const video = document.querySelector<HTMLVideoElement>('#webcamPreview')
-const startButton = document.querySelector<HTMLButtonElement>('#startButton')
-const recenterButton = document.querySelector<HTMLButtonElement>('#recenterButton')
-const invertXCheckbox = document.querySelector<HTMLInputElement>('#invertXCheckbox')
-const sensitivitySlider = document.querySelector<HTMLInputElement>('#sensitivitySlider')
-const sensitivityValue = document.querySelector<HTMLOutputElement>('#sensitivityValue')
-const statusText = document.querySelector<HTMLElement>('#statusText')
-const trackingText = document.querySelector<HTMLElement>('#trackingText')
-const cameraText = document.querySelector<HTMLElement>('#cameraText')
+const canvas = document.querySelector<HTMLCanvasElement>('#sceneCanvas')!
+const video = document.querySelector<HTMLVideoElement>('#webcamPreview')!
+const startButton = document.querySelector<HTMLButtonElement>('#startButton')!
+const recenterButton = document.querySelector<HTMLButtonElement>('#recenterButton')!
+const invertXCheckbox = document.querySelector<HTMLInputElement>('#invertXCheckbox')!
+const sensitivitySlider = document.querySelector<HTMLInputElement>('#sensitivitySlider')!
+const sensitivityValue = document.querySelector<HTMLOutputElement>('#sensitivityValue')!
+const statusText = document.querySelector<HTMLElement>('#statusText')!
+const trackingText = document.querySelector<HTMLElement>('#trackingText')!
+const cameraText = document.querySelector<HTMLElement>('#cameraText')!
 
 if (
   !canvas ||
